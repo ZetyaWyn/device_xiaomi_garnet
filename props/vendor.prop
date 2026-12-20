@@ -167,6 +167,9 @@ vendor.audio.dolby.ds2.hardbypass=false
 # Perf
 ro.vendor.extension_library=libqti-perfd-client.so
 
+# PASR
+vendor.pasr.activemode.enabled=false
+
 # Qcomd
 persist.vendor.qcomsysd.enabled=1
 
